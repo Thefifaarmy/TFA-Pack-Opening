@@ -1,0 +1,21 @@
+{
+  "Premier League": [
+    {"name":"Erling Haaland","ovr":91,"pos":"ST","club":"Man City","league":"Premier League","nation":"Norway"},
+    {"name":"Kevin De Bruyne","ovr":91,"pos":"CM","club":"Man City","league":"Premier League","nation":"Belgium"},
+    {"name":"Mohamed Salah","ovr":90,"pos":"RW","club":"Liverpool","league":"Premier League","nation":"Egypt"},
+    {"name":"Bukayo Saka","ovr":86,"pos":"RW","club":"Arsenal","league":"Premier League","nation":"England"}
+  ],
+  "LaLiga EA SPORTS": [],
+  "Bundesliga": [],
+  "Serie A TIM": [],
+  "Ligue 1 Uber Eats": [],
+  "EFL Championship": [],
+  "Saudi Pro League": [],
+  "MLS": [],
+  "Icons": [
+    {"name":"Pelé","ovr":98,"pos":"CF","club":"Icons","league":"Icons","nation":"Brazil","tier":"icon","value":250000}
+  ],
+  "Heroes": [
+    {"name":"Yaya Touré","ovr":91,"pos":"CM","club":"Heroes","league":"Heroes","nation":"Ivory Coast","tier":"hero","value":30000}
+  ]
+}
